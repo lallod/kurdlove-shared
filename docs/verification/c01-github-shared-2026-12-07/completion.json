@@ -92,10 +92,49 @@
   "rork": {
     "connected": false,
     "roundTripVerified": false,
-    "nextRequiredInput": "Owner signs in to the Rork account containing the original KurdLove Expo project and opens that project; then resume compatibility and GitHub binding inspection.",
-    "loginRequired": true,
+    "nextRequiredInput": "Resolve the Free account GitHub subscription gate and confirm that the existing Expo project can bind the already-created lallod/kurdlove-shared repository. No subscription purchase is authorized or made; upgrading alone does not prove compatibility.",
+    "loginRequired": false,
     "loginPageObserved": "https://rork.com/auth?from=header",
-    "observationAt": "2026-12-07T20:11:28.199Z",
-    "projectListInspected": false
+    "observationAt": "2026-12-07T20:19:47.284Z",
+    "projectListInspected": true,
+    "originalProject": {
+      "url": "https://rork.com/p/gq728uet0bocgatitsuk5",
+      "title": "Kurdish Dating & Social App",
+      "platform": "Expo",
+      "linkedRepositoryObserved": "https://github.com/lallod/rork-2026",
+      "connectionPreserved": true,
+      "previewBundleIdObserved": "com.kurdlove.rorkpreview",
+      "sourceParityWithSharedRepositoryVerified": false
+    },
+    "clonedProject": {
+      "url": "https://rork.com/p/azff14fjrd3jwtpm5cowm",
+      "title": "KurdLove Shared",
+      "platform": "Expo",
+      "creationMethod": "Built-in Clone project from the existing Expo project",
+      "creationConfirmedByUi": "Project cloned, redirecting to a new chat",
+      "newNativePlatformAdded": false,
+      "githubConnected": false,
+      "sourceParityWithSharedRepositoryVerified": false,
+      "serviceIsolationNotice": "Rork states cloned websites and Cloudflare backend have separate new addresses and empty data; an original Supabase database may still be shared.",
+      "backendBindingChangedByCodex": false
+    },
+    "githubAttempt": {
+      "control": "Options > GitHub > Create repo",
+      "observedResult": "Pricing Plans dialog; current plan Free",
+      "repositoryPickerReached": false,
+      "existingRepositorySelectionSupported": "unknown",
+      "syncBranch": "unknown",
+      "subscriptionPurchased": false,
+      "subscriptionMinimumDisplayed": {
+        "currency": "USD",
+        "amount": 20,
+        "interval": "month"
+      },
+      "dialogClosed": true
+    },
+    "status": "EXPO_CLONE_CREATED_GITHUB_FLOW_BLOCKED_BY_SUBSCRIPTION_GATE",
+    "appAgentPromptSent": false,
+    "secretsEntered": false,
+    "accessExpanded": false
   }
 }
