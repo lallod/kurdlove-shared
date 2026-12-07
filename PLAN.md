@@ -42,6 +42,10 @@ støtte for ny repo-/grenbinding mangler fortsatt; ingen toveis synk er påståt
 Den nye lokale arbeidskopien er C:/Users/Lallo/.codex/worktrees/kurdlove-shared/kurdlove.
 Status: sikring og første GitHub-overføring levert; Rork-kompatibilitet og
 synkprøve gjenstår innen samme avgrensede oppsett.
+7. desember, første Rork-kontroll: innloggingssiden er åpnet i nettleseren.
+Ingen Rork-økt er innlogget, og prosjektlisten er derfor ikke kontrollert.
+Eier må logge inn på kontoen som har originalprosjektet og åpne KurdLove;
+etterpå kontrolleres repo-/grenbinding før noen synk eller appendring.
 Eksisterende repositoryer og arbeidsmappe beholdes. GitHub Actions er
 midlertidig deaktivert bare i det nye repositoryet til miljø, private bevis
 og byggutløsere er avklart. Ingen produksjon eller appbutikk er endret.

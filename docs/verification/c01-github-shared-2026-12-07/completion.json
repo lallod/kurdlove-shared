@@ -92,6 +92,10 @@
   "rork": {
     "connected": false,
     "roundTripVerified": false,
-    "nextRequiredInput": "URL of the existing KurdLove Rork project, then confirm its ability to use this new private monorepo without conversion."
+    "nextRequiredInput": "Owner signs in to the Rork account containing the original KurdLove Expo project and opens that project; then resume compatibility and GitHub binding inspection.",
+    "loginRequired": true,
+    "loginPageObserved": "https://rork.com/auth?from=header",
+    "observationAt": "2026-12-07T20:11:28.199Z",
+    "projectListInspected": false
   }
 }

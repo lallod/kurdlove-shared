@@ -7,7 +7,7 @@
   "nextTask": "B01",
   "environment": "N169:175 ga ulike likte innlegg samme skjermlesernavn.176 inkluderer innleggsteksten. Lagret-kontroll, detalj/retur og opprydding består. TalkBack-innstillinger tilbakeført; full hjelpemiddeltest åpen.",
   "candidate": "Android176.169 prøver/222 gjennomføringer:165 pass, én feil N26, tre blokkert. 825/7200 min; N118 uendret233/270. Fulltest/M1/M2/M3 åpne.",
-  "sourceSha256": "b4da6027d74fb732c0f53381b4f785e2c7db59a4e5d92f97aeeb6732e1b13340",
+  "sourceSha256": "1499c700195b8cd2e91daa84607a8ec68b8d0b642e139b2c163f60358292872e",
   "tasks": [
     {
       "id": "K00",
