@@ -1,34 +1,42 @@
 # KurdLove
 
-## Shared repository
+## Shared source and existing Rork connection
 
-The shared source repository is [lallod/kurdlove-shared](https://github.com/lallod/kurdlove-shared).
-It contains the current working source for the mobile app, admin, Supabase,
-shared packages, supporting services, tools, design references and reviewed
-verification summaries. It starts with a clean history; the original repositories
-and a hash-verified local snapshot remain available for recovery.
+The active connected repository is [lallod/rork-2026](https://github.com/lallod/rork-2026),
+branch `main`, used by the original Rork Expo project. The complete source snapshot
+in [lallod/kurdlove-shared](https://github.com/lallod/kurdlove-shared) is retained separately.
+The owner selected updating the existing connection on 7 December 2026. See
+`PLAN.md` for the actual transfer and synchronization status; a connected badge
+alone does not prove full two-way file-change verification.
 
 The active mobile app stays at `rork-2026-main/expo`. Keep the repository layout,
-native modules and existing backend identities. `rork.json` describes the app root;
-this does not prove Rork has connected or accepted this monorepo.
-Continue the existing Expo project where supported. A native Swift/Kotlin rebuild
-requires a separate product decision.
+native modules, application identity and existing backend identities. `rork.json`
+describes the app root. Continue the existing Expo project; a native Swift/Kotlin
+rebuild requires a separate product decision.
 
-`PLAN.md` remains the only task/status authority. Hand off one existing task ID and
-source commit at a time between Codex and Rork. Codex uses `codex/` branches;
-Rork's actual synchronization branch must be verified before it writes.
+`PLAN.md` is the only task/status authority. Hand off one existing task ID and
+source commit at a time. Codex uses `codex/` branches. Only one writer is active;
+Rork automatically syncs its changes to the connected `main` branch. The latest
+Free-account probe confirmed GitHub-to-Rork file transfer, while an actual file
+change from Rork remains unverified and depends on the available Free quota.
+
+Old source and design files remain recoverable through the existing Git history
+and the named recovery tag recorded in the transfer evidence. The current tree
+contains the reviewed app, admin, Supabase, shared packages, supporting services,
+tools, design references and verification summaries.
 
 The complete local verification archive, private admin screenshots, environment
 secrets, signing credentials and generated build/cache files are not Git content.
 The transfer record in `docs/verification/c01-github-shared-2026-12-07/completion.json`
-identifies the protected evidence required by the existing plan checks. A fresh
-clone needs those original files through the private evidence channel before
-`pnpm plan:check` can pass. Missing evidence must not be replaced with placeholder
-files or used to erase completed test results.
+identifies the three original private artifacts required by existing plan checks.
+A fresh clone needs those artifacts through the private evidence channel before
+`pnpm plan:check` can pass; never replace them with placeholders.
 
-GitHub Actions are initially disabled for this new repository. Configure the
-intended environment, private evidence and authorized build path before enabling
-them. This source transfer does not activate production or establish app readiness.
+GitHub Actions remain disabled in `kurdlove-shared`. The existing `rork-2026`
+workflow settings are retained. Source-transfer and status commits use `[skip ci]`.
+Rork can automatically commit even after a read-only prompt, so control CI usage
+before further Rork agent turns. This transfer does not publish the app, replace
+runtime testing, or establish release readiness.
 
 KurdLove is a Kurdish dating and community application with dating, messaging, posts, stories, questions, events, services, safety tools, notifications, memberships, and web administration.
 
