@@ -1,0 +1,6 @@
+packages:
+  - apps/mobile
+  - apps/api
+  - apps/web
+  - sites/synthetic-photo-pool-host
+  - packages/shared

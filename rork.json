@@ -1,0 +1,9 @@
+{
+  "apps": [
+    {
+      "name": "KurdLove",
+      "path": "rork-2026-main/expo",
+      "framework": "react-native"
+    }
+  ]
+}

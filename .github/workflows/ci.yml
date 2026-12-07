@@ -1,0 +1,84 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - codex/**
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  active-release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      CI: "true"
+      EXPO_PUBLIC_AUTH_PROVIDER: supabase
+      EXPO_PUBLIC_SUPABASE_URL: https://eauapgyhgzzasibwfxpp.supabase.co
+      EXPO_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.EXPO_PUBLIC_SUPABASE_ANON_KEY }}
+      EXPO_PUBLIC_SUPABASE_EMAIL_REDIRECT_URL: kurdlove://auth
+      EXPO_PUBLIC_REQUIRE_AUTH: "true"
+      EXPO_PUBLIC_REQUIRE_BETA_INVITE: "false"
+      EXPO_PUBLIC_PUBLIC_SIGNUP_APPROVED: "true"
+      EXPO_PUBLIC_ALLOW_DEMO_ACCESS: "false"
+      EXPO_PUBLIC_ENABLE_DEMO_TOOLS: "false"
+      EXPO_PUBLIC_ENABLE_E2E_AUTH: "false"
+      EXPO_PUBLIC_LAUNCH_QA_MODE: "false"
+      EXPO_PUBLIC_PAYMENTS_ENABLED: "false"
+      NEXT_PUBLIC_SUPABASE_URL: https://eauapgyhgzzasibwfxpp.supabase.co
+      NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.EXPO_PUBLIC_SUPABASE_ANON_KEY }}
+      SENTRY_DISABLE_AUTO_UPLOAD: "true"
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v6
+        with:
+          version: 9.12.0
+
+      - name: Setup Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install workspace dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Install Rork dependencies
+        working-directory: rork-2026-main/expo
+        run: npm ci
+
+      - name: Install Playwright Chromium
+        working-directory: rork-2026-main/expo
+        run: npm exec -- playwright install --with-deps chromium
+
+      - name: Check active app and production contracts
+        run: pnpm app:check
+
+      - name: Check admin release
+        run: pnpm admin:release-check
+
+      - name: Test public legal pages
+        run: pnpm public:legal-smoke
+
+      - name: Test signed-out app routes
+        run: pnpm rork:web:route-smoke
+
+      - name: Test signed-out app interactions
+        run: pnpm rork:web:interaction-smoke
+
+      - name: Test authenticated app release flows
+        run: pnpm rork:web:release-smoke
+
+      - name: Package Cloudflare web beta assets
+        run: pnpm beta:web:package
+
+      - name: Check release housekeeping
+        run: pnpm release:housekeeping-check

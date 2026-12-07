@@ -1,0 +1,61 @@
+{
+  "recordType": "private-repository-transfer",
+  "taskIds": [
+    "C01",
+    "C04",
+    "C06"
+  ],
+  "recordedAt": "2026-12-07T20:02:15.149Z",
+  "authorization": "Owner requested a new GitHub repository containing the whole project for Codex and Rork.",
+  "repository": "https://github.com/lallod/kurdlove-shared",
+  "visibility": "private",
+  "status": "SOURCE_PREPARED_REMOTE_PUSH_PENDING",
+  "originalHead": "69f658380854e2dad909d1345e044c22c5ed9fb8",
+  "originalRepositoriesPreserved": true,
+  "originalWorkspacePreserved": true,
+  "backup": {
+    "target": "C:\\Users\\Lallo\\.codex\\backups\\kurdlove-before-shared-20261207",
+    "files": 35779,
+    "bytes": 11537688222,
+    "manifestSha256": "8ec2f1a13f81329abdb5a2d3f6eda6bb15b8ef86a47526c0062a1bdf91a3ac9a"
+  },
+  "sourceExport": {
+    "target": "C:\\Users\\Lallo\\.codex\\worktrees\\kurdlove-shared\\kurdlove",
+    "files": 5205,
+    "bytes": 333308036,
+    "manifestSha256": "dff201b11dd41da212daaa8ef8685be5737e8ba4f4f72f35e108e2814cd62c07"
+  },
+  "sourceFileSelection": "All current source from the active and retained project roots, including uncommitted changes, plus required shared workspace source and reviewed documentation. Complete verification archive is retained in protected local backup.",
+  "patternScan": {
+    "textFiles": 3924,
+    "findingsReviewed": 8,
+    "disposition": "Local development connection examples, explicit placeholders and synthetic secret-detection fixtures; no real credential finding. No raw values recorded."
+  },
+  "knownSecretScan": {
+    "valuesChecked": 3,
+    "matchingFiles": 0
+  },
+  "privateEvidence": [
+    {
+      "path": "docs/verification/c01-account-register-2026-11-17/hosted-account-register.jpg",
+      "sha256": "7603cc2674cb564eff7417de6ab8560a76a2db8aa86451c937e78573f976e99d",
+      "localBackupPath": "C:\\Users\\Lallo\\.codex\\backups\\kurdlove-before-shared-20261207\\docs\\verification\\c01-account-register-2026-11-17\\hosted-account-register.jpg"
+    },
+    {
+      "path": "docs/verification/c04-emulator-full-test-2026-11-24/report-media156-20261207/admin-image-visible.jpg",
+      "sha256": "1a26e1d6093f2b63e8af4fd08851e6ee8e14ca1a05017eb367cb190dd86f690b",
+      "localBackupPath": "C:\\Users\\Lallo\\.codex\\backups\\kurdlove-before-shared-20261207\\docs\\verification\\c04-emulator-full-test-2026-11-24\\report-media156-20261207\\admin-image-visible.jpg"
+    },
+    {
+      "path": "docs/verification/rest-consolidation-2026-10-24/before-state.json.gz",
+      "sha256": "beb3107f7afa3739c4afdb5c392f9c5e0622ead8e72e1317315f5371e6bffe01",
+      "localBackupPath": "C:\\Users\\Lallo\\.codex\\backups\\kurdlove-before-shared-20261207\\docs\\verification\\rest-consolidation-2026-10-24\\before-state.json.gz"
+    }
+  ],
+  "privateEvidenceRequiredForFreshClonePlanCheck": true,
+  "actionsEnabled": false,
+  "rorkConnected": false,
+  "rorkRoundTripVerified": false,
+  "productRuntimeChanged": false,
+  "planScopeChanged": false
+}
