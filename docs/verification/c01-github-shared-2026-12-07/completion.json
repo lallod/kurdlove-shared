@@ -5,11 +5,11 @@
     "C04",
     "C06"
   ],
-  "recordedAt": "2026-12-07T20:02:15.149Z",
+  "recordedAt": "2026-12-07T20:07:29.247Z",
   "authorization": "Owner requested a new GitHub repository containing the whole project for Codex and Rork.",
   "repository": "https://github.com/lallod/kurdlove-shared",
   "visibility": "private",
-  "status": "SOURCE_PREPARED_REMOTE_PUSH_PENDING",
+  "status": "PRIVATE_REPOSITORY_SOURCE_TRANSFER_VERIFIED_RORK_PENDING",
   "originalHead": "69f658380854e2dad909d1345e044c22c5ed9fb8",
   "originalRepositoriesPreserved": true,
   "originalWorkspacePreserved": true,
@@ -57,5 +57,41 @@
   "rorkConnected": false,
   "rorkRoundTripVerified": false,
   "productRuntimeChanged": false,
-  "planScopeChanged": false
+  "planScopeChanged": false,
+  "initialSourceCommit": "cb50fa852a93ae381cdda7ac3c94cbcd59034378",
+  "remoteVerification": {
+    "files": 5206,
+    "matchingGitBlobHashes": 5206,
+    "mismatches": 0,
+    "extraFiles": 0,
+    "defaultBranch": "main",
+    "private": true,
+    "codexReadWriteAccessConfirmed": true,
+    "actionsEnabled": false
+  },
+  "localParity": {
+    "checkedFiles": 5203,
+    "matchingFiles": 5203,
+    "sourceAndToolFiles": 3376,
+    "intentionalDifferences": [
+      "README.md",
+      ".gitignore",
+      "PLAN.md status and generated admin status",
+      "transfer evidence"
+    ]
+  },
+  "planCheck": {
+    "originalWorkspace": "passed",
+    "sharedWorkspaceWithPrivateEvidence": "passed",
+    "freshCloneWithoutPrivateEvidence": "requires the three withheld original artifacts; not claimed passed"
+  },
+  "backupSupplement": {
+    "designFiles": 35,
+    "path": "C:\\Users\\Lallo\\.codex\\backups\\kurdlove-before-shared-20261207\\supplement-output"
+  },
+  "rork": {
+    "connected": false,
+    "roundTripVerified": false,
+    "nextRequiredInput": "URL of the existing KurdLove Rork project, then confirm its ability to use this new private monorepo without conversion."
+  }
 }
